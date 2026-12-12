@@ -107,4 +107,4 @@ status    open to interesting problems
   <sub><code>$ ping krish</code> — response time: usually same day</sub>
 </div>
 
-<div align="center"><sub><!-- LAST_SYNCED_START --> last synced: `2026-12-11 19:56 UTC` <!-- LAST_SYNCED_END --></sub></div>
+<div align="center"><sub><!-- LAST_SYNCED_START --> last synced: `2026-12-12 18:42 UTC` <!-- LAST_SYNCED_END --></sub></div>
