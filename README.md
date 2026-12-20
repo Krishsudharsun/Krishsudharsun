@@ -16,7 +16,7 @@
 <summary><code>$ cat about.md</code></summary>
 <br>
 
-I run **UPFINITY** — leading project execution, client delivery, and the backend/database side of things. Outside of that, I spend most of my time on the security side: Linux, networking, OSINT, and slowly working through bug bounty and reverse engineering.
+I run **UPFINITY** <a href="https://upfinityteam.com/">click here</a> — leading project execution, client delivery, and the backend/database side of things. Outside of that, I spend most of my time on the security side: Linux, networking, OSINT, and slowly working through bug bounty and reverse engineering.
 
 I don't think of myself as "a developer who also likes security" — it's closer to the reverse. Backend work is where the paycheck is; figuring out how systems break is where the curiosity is.
 
